@@ -1,6 +1,6 @@
 [package]
 name = "chart-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "SVG chart generator for Rust - bar charts with gap control, line charts with point markers, pie charts with donut holes, linear and category axes with nice tick calculation, a legend model and a color palette. Zero dependencies."
 license = "MIT OR Apache-2.0"
